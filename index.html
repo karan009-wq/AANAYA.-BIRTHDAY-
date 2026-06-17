@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aanaya ❤️</title>
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#141E30,#243B55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color:white;
+}
+
+.balloon{
+    position:absolute;
+    bottom:-100px;
+    font-size:40px;
+    animation:float 10s linear infinite;
+}
+
+.b1{left:10%; animation-delay:0s;}
+.b2{left:30%; animation-delay:2s;}
+.b3{left:50%; animation-delay:4s;}
+.b4{left:70%; animation-delay:1s;}
+.b5{left:90%; animation-delay:3s;}
+
+@keyframes float{
+    from{transform:translateY(0);}
+    to{transform:translateY(-120vh);}
+}
+
+.box,.card{
+    position:relative;
+    z-index:10;
+    width:85%;
+    max-width:450px;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(12px);
+}
+
+.card{display:none;}
+
+button{
+    padding:12px 22px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d6d;
+    color:white;
+    font-size:18px;
+}
+
+.heart{
+    font-size:60px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    50%{transform:scale(1.2);}
+}
+
+.fireworks{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    text-align:center;
+    font-size:40px;
+    animation:spark 1s infinite;
+}
+
+@keyframes spark{
+    50%{opacity:0.5;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="fireworks">🎆 ✨ 🎇 ✨ 🎆</div>
+
+<div class="balloon b1">🎈</div>
+<div class="balloon b2">🎈</div>
+<div class="balloon b3">🎈</div>
+<div class="balloon b4">🎈</div>
+<div class="balloon b5">🎈</div>
+
+<div class="box" id="box">
+    <h1>🎁 Special Surprise For Aanaya</h1>
+    <p>Tap to open your birthday gift ❤️</p>
+    <button onclick="openGift()">Open Gift 🎁</button>
+</div>
+
+<div class="card" id="card">
+    <h1>🎂 Happy Birthday Aanaya ❤️</h1>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        Dear Aanaya,<br><br>
+        May your life be filled with happiness,
+        dreams and beautiful memories. ✨🌸
+    </p>
+
+    <h3>Made with ❤️ by Karan</h3>
+</div>
+
+<script>
+function openGift(){
+    document.getElementById("box").style.display="none";
+    document.getElementById("card").style.display="block";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
